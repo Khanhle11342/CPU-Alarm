@@ -1,0 +1,8 @@
+AWS_REGION=ap-southeast-2
+AWS_ACCOUNT_ID=544011261607
+EC2_INSTANCE_ID=i-075cdde2fa2a22fbc
+EC2_INSTANCE_NAME=Test-Alarm
+SNS_TOPIC_NAME=ec2-cpu-alert-topic
+SNS_TOPIC_ARN=arn:aws:sns:ap-southeast-2:544011261607:ec2-cpu-alert-topic
+EMAIL=khanhle11342@gmail.com
+CLOUDWATCH_ALARM_NAME=ec2-cpu-high-80-5min

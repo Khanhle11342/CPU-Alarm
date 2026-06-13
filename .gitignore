@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.terraform.tfvars
+crash.log
+crash.*.log
+.terraform.lock.hcl.backup
+
+*.pem
+*.key
+
+.DS_Store
+Thumbs.db
